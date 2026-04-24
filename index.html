@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Aidoo Emmanuel — personal portfolio: about, project highlights, and contact."
+    />
+    <title>Aidoo Emmanuel | Portfolio</title>
+    <!-- Google Font: Inter (clean, readable sans-serif) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- Skip link improves keyboard navigation (keeps the page simple without scripts) -->
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <!-- ========== Header ========== -->
+    <header class="site-header" id="top">
+      <div class="header-inner">
+        <a class="logo" href="#top">Aidoo Emmanuel</a>
+        <nav class="main-nav" aria-label="Main navigation">
+          <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <!-- ========== Main content ========== -->
+    <main id="main">
+      <!-- Hero: name, role, tagline -->
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-inner">
+          <p class="hero-kicker">Hello — I’m</p>
+          <h1 id="hero-title" class="hero-title">Aidoo Emmanuel</h1>
+          <p class="hero-role">Product designer &amp; front-end developer</p>
+          <p class="hero-tagline">
+            I craft clear interfaces and lean code, focused on usability and
+            calm aesthetics.
+          </p>
+          <a class="btn" href="#projects">View work</a>
+        </div>
+      </section>
+
+      <!-- About -->
+      <section class="section about" id="about" aria-labelledby="about-title">
+        <div class="section-inner">
+          <h2 id="about-title" class="section-title">About</h2>
+          <p class="about-text">
+            I’m a designer–developer with a love for whitespace, typography, and
+            systems that feel effortless to use. I collaborate with small teams
+            to ship web products that balance function and form — always
+            learning, always iterating. When I’m not at the desk, I read about
+            architecture and take long walks with a camera.
+          </p>
+        </div>
+      </section>
+
+      <!-- Projects -->
+      <section
+        class="section projects"
+        id="projects"
+        aria-labelledby="projects-title"
+      >
+        <div class="section-inner">
+          <h2 id="projects-title" class="section-title">Projects</h2>
+          <p class="section-lead">
+            A few public repositories on GitHub — well-known open-source
+            projects worth exploring.
+          </p>
+
+          <div class="project-grid">
+            <!-- next.js (vercel/next.js) -->
+            <article class="project-card">
+              <a
+                class="project-card__link"
+                href="https://github.com/vercel/next.js"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <div class="project-card__image-wrap">
+                  <img
+                    class="project-card__image"
+                    src="https://placehold.co/800x500/f5f5f5/737373?text=Next.js"
+                    alt="Next.js project placeholder"
+                    width="800"
+                    height="500"
+                    loading="lazy"
+                  />
+                </div>
+                <h3 class="project-card__title">Next.js</h3>
+                <p class="project-card__desc">
+                  The React framework for production: hybrid static &amp; server
+                  rendering, file-based routing, and a focused developer
+                  experience.
+                </p>
+                <span class="project-card__cta">View on GitHub</span>
+              </a>
+            </article>
+
+            <!-- React (facebook/react) -->
+            <article class="project-card">
+              <a
+                class="project-card__link"
+                href="https://github.com/facebook/react"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <div class="project-card__image-wrap">
+                  <img
+                    class="project-card__image"
+                    src="https://placehold.co/800x500/eeeeee/737373?text=React"
+                    alt="React project placeholder"
+                    width="800"
+                    height="500"
+                    loading="lazy"
+                  />
+                </div>
+                <h3 class="project-card__title">React</h3>
+                <p class="project-card__desc">
+                  The library for web and native user interfaces — declarative,
+                  component-based, and widely used to build fast, interactive
+                  UIs.
+                </p>
+                <span class="project-card__cta">View on GitHub</span>
+              </a>
+            </article>
+
+            <!-- TypeScript (microsoft/TypeScript) -->
+            <article class="project-card">
+              <a
+                class="project-card__link"
+                href="https://github.com/microsoft/TypeScript"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <div class="project-card__image-wrap">
+                  <img
+                    class="project-card__image"
+                    src="https://placehold.co/800x500/eeeeee/737373?text=TypeScript"
+                    alt="TypeScript project placeholder"
+                    width="800"
+                    height="500"
+                    loading="lazy"
+                  />
+                </div>
+                <h3 class="project-card__title">TypeScript</h3>
+                <p class="project-card__desc">
+                  A typed superset of JavaScript that compiles to plain JS
+                  &mdash; tooling, editor support, and safer refactors for large
+                  codebases.
+                </p>
+                <span class="project-card__cta">View on GitHub</span>
+              </a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact -->
+      <section
+        class="section contact"
+        id="contact"
+        aria-labelledby="contact-title"
+      >
+        <div class="section-inner contact-inner">
+          <h2 id="contact-title" class="section-title">Contact</h2>
+          <p class="contact-intro">
+            Say hello for collaborations, freelance, or a friendly chat.
+          </p>
+          <p class="contact-email">
+            <a href="mailto:you@example.com">you@example.com</a>
+          </p>
+          <ul class="social-list" aria-label="Social links">
+            <li>
+              <a href="https://github.com" target="_blank" rel="noopener noreferrer">GitHub</a>
+            </li>
+            <li>
+              <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            </li>
+            <li>
+              <a href="https://dribbble.com" target="_blank" rel="noopener noreferrer">Dribbble</a>
+            </li>
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <!-- ========== Footer ========== -->
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <p class="footer-copy">
+          &copy; <span class="footer-year">2026</span> Aidoo Emmanuel. All rights
+          reserved.
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>
